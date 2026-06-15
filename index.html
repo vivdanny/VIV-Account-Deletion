@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VIV Ring Account Deletion Request</title>
+    <meta
+      name="description"
+      content="Request deletion of your VIV Ring account and associated data."
+    >
+    <style>
+      :root {
+        color-scheme: light;
+        --background: #f7f7f4;
+        --surface: #ffffff;
+        --text: #222326;
+        --muted: #62666d;
+        --line: #deded8;
+        --accent: #315f57;
+        --accent-soft: #e7f0ed;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+
+      main {
+        width: min(920px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0;
+      }
+
+      header {
+        margin-bottom: 28px;
+      }
+
+      .eyebrow {
+        margin: 0 0 10px;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(32px, 5vw, 48px);
+        line-height: 1.15;
+        letter-spacing: 0;
+      }
+
+      .intro {
+        margin: 18px 0 0;
+        color: var(--muted);
+        font-size: 18px;
+      }
+
+      section {
+        margin-top: 18px;
+        padding: 28px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 22px;
+      }
+
+      p {
+        margin: 0 0 14px;
+      }
+
+      ul,
+      ol {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      a {
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      .action {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 12px 18px;
+        border-radius: 6px;
+        background: var(--accent);
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      .note {
+        margin-top: 16px;
+        padding: 14px 16px;
+        border-radius: 6px;
+        background: var(--accent-soft);
+        color: #264740;
+      }
+
+      .divider {
+        margin: 36px 0 18px;
+        border: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      footer {
+        margin-top: 28px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      @media (max-width: 640px) {
+        main {
+          width: min(100% - 24px, 920px);
+          padding: 36px 0;
+        }
+
+        section {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">VIV Ring</p>
+        <h1>계정 및 데이터 삭제 요청</h1>
+        <p class="intro">
+          VIV Ring 앱 계정과 계정에 연결된 데이터를 삭제하려면 아래 방법으로 요청해 주세요.
+        </p>
+      </header>
+
+      <section aria-labelledby="request-ko">
+        <h2 id="request-ko">삭제 요청 방법</h2>
+        <ol>
+          <li>
+            VIV Ring 계정에 사용한 이메일 주소로
+            <a href="mailto:viv@vivring.ai?subject=VIV%20Ring%20계정%20삭제%20요청&body=VIV%20Ring%20계정%20삭제를%20요청합니다.%0A%0A계정%20이메일:%0A요청자%20이름:%0A추가%20요청사항:">viv@vivring.ai</a>
+            에 삭제 요청 메일을 보내주세요.
+          </li>
+          <li>메일 제목에 “VIV Ring 계정 삭제 요청”을 포함해 주세요.</li>
+          <li>본인 확인을 위해 계정 이메일 주소 및 필요한 확인 정보를 요청할 수 있습니다.</li>
+        </ol>
+        <a
+          class="action"
+          href="mailto:viv@vivring.ai?subject=VIV%20Ring%20계정%20삭제%20요청&body=VIV%20Ring%20계정%20삭제를%20요청합니다.%0A%0A계정%20이메일:%0A요청자%20이름:%0A추가%20요청사항:"
+        >
+          이메일로 삭제 요청하기
+        </a>
+        <p class="note">
+          앱을 이용할 수 있는 경우, VIV Ring 앱의 Settings &gt; Profile &gt; Delete Account에서도 계정 삭제를 요청할 수 있습니다.
+        </p>
+      </section>
+
+      <section aria-labelledby="data-ko">
+        <h2 id="data-ko">삭제되는 데이터</h2>
+        <ul>
+          <li>계정 정보: 이메일 주소, 사용자 ID, 프로필 정보</li>
+          <li>사용자 프로필 정보: 이름, 생년월일, 성별, 키, 몸무게, 보폭 등</li>
+          <li>건강 및 생체 정보: 심박수, HRV, 수면, 활동, 스트레스 등 VIV Ring 앱에서 생성 또는 저장된 데이터</li>
+          <li>앱 이용 과정에서 계정에 연결된 설정 및 서비스 데이터</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="retention-ko">
+        <h2 id="retention-ko">보관될 수 있는 데이터 및 기간</h2>
+        <p>
+          계정 삭제 요청이 처리되면 계정과 관련 데이터는 삭제됩니다. 다만 관련 법령 준수, 보안, 부정 이용 방지,
+          분쟁 대응 또는 정산 목적상 필요한 일부 기록은 관련 법령 및 개인정보 처리방침에 따라 제한된 기간 동안
+          분리 보관될 수 있습니다.
+        </p>
+        <ul>
+          <li>부정 이용 방지 기록: 최대 1년</li>
+          <li>결제 및 거래 기록: 관련 법령에 따라 최대 5년</li>
+          <li>소비자 불만 또는 분쟁 처리 기록: 관련 법령에 따라 최대 3년</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="timeline-ko">
+        <h2 id="timeline-ko">처리 기간</h2>
+        <p>
+          삭제 요청은 본인 확인 후 지체 없이 처리합니다. 일반적으로 30일 이내에 요청을 검토하고 처리 결과를 안내합니다.
+          추가 확인이 필요한 경우 이메일로 연락드릴 수 있습니다.
+        </p>
+      </section>
+
+      <hr class="divider">
+
+      <header>
+        <p class="eyebrow">VIV Ring</p>
+        <h1>Account and Data Deletion Request</h1>
+        <p class="intro">
+          Use this page to request deletion of your VIV Ring app account and associated data.
+        </p>
+      </header>
+
+      <section aria-labelledby="request-en">
+        <h2 id="request-en">How to Request Deletion</h2>
+        <ol>
+          <li>
+            Send an email to
+            <a href="mailto:viv@vivring.ai?subject=VIV%20Ring%20Account%20Deletion%20Request&body=I%20would%20like%20to%20request%20deletion%20of%20my%20VIV%20Ring%20account.%0A%0AAccount%20email:%0AName:%0AAdditional%20request:">viv@vivring.ai</a>
+            from the email address used for your VIV Ring account.
+          </li>
+          <li>Include “VIV Ring Account Deletion Request” in the email subject.</li>
+          <li>We may ask for information needed to verify your identity before processing the request.</li>
+        </ol>
+        <a
+          class="action"
+          href="mailto:viv@vivring.ai?subject=VIV%20Ring%20Account%20Deletion%20Request&body=I%20would%20like%20to%20request%20deletion%20of%20my%20VIV%20Ring%20account.%0A%0AAccount%20email:%0AName:%0AAdditional%20request:"
+        >
+          Request by Email
+        </a>
+        <p class="note">
+          If you can access the app, you can also request account deletion in the VIV Ring app at Settings &gt; Profile &gt; Delete Account.
+        </p>
+      </section>
+
+      <section aria-labelledby="data-en">
+        <h2 id="data-en">Data Deleted</h2>
+        <ul>
+          <li>Account information, including email address, user ID, and profile information</li>
+          <li>User profile information, including name, date of birth, gender, height, weight, and step length</li>
+          <li>Health and biometric data generated or stored through the VIV Ring app, including heart rate, HRV, sleep, activity, and stress data</li>
+          <li>Settings and service data associated with your account</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="retention-en">
+        <h2 id="retention-en">Data That May Be Retained</h2>
+        <p>
+          After your account deletion request is processed, your account and associated data will be deleted.
+          Certain records may be retained for a limited period where required for legal compliance, security,
+          fraud prevention, dispute handling, or settlement purposes, as described in our privacy policy.
+        </p>
+        <ul>
+          <li>Fraud prevention records: up to 1 year</li>
+          <li>Payment and transaction records: up to 5 years where required by applicable law</li>
+          <li>Consumer complaint or dispute records: up to 3 years where required by applicable law</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="timeline-en">
+        <h2 id="timeline-en">Processing Time</h2>
+        <p>
+          We will process deletion requests without undue delay after identity verification. In general, we review
+          and respond to requests within 30 days. We may contact you by email if additional verification is needed.
+        </p>
+      </section>
+
+      <footer>
+        <p>VIV HEALTH INC. | <a href="mailto:viv@vivring.ai">viv@vivring.ai</a> | vivring.ai</p>
+      </footer>
+    </main>
+  </body>
+</html>
